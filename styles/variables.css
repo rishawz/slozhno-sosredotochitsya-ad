@@ -2,3 +2,50 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
+:root {
+  /* Типографика */
+  --font-family: 'IBM Plex mono', monospace;
+  --font-size-base: 1.125rem;
+  --line-height-base: 1.3;
+
+  /* Геометрия */
+  --page-margin: 10px;
+  --screen-min-height: 668px;
+  --main-padding-block: 40px;
+  --section-gap: 50px;
+  --content-gap: 20px;
+  --gallery-gap: 10px;
+  --corner-size: 25px;
+
+  /* Цвета основной (тёмной) темы */
+  --color-background: #000028;
+  --color-text: #f1b2ce;
+  --color-accent: #ff0070;
+  --color-title: #db00ff;
+  --color-heading: var(--color-accent);
+  --color-interface: var(--color-accent);
+  --color-decor-text: #000028;
+  --color-hover-border: rgb(255 0 112 / 0.4);
+  --color-footer-shadow: #ff0070;
+
+  /* Элементы, зависящие от темы */
+  --cover-image: url('../images/cover-image-dark.png');
+  --rec-display: block;
+}
+
+@media (width >= 768px) {
+  :root {
+    --page-margin: 20px;
+    --screen-min-height: 1024px;
+    --main-padding-block: 60px;
+    --section-gap: 80px;
+    --gallery-gap: 20px;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --screen-min-height: 768px;
+  }
+}
